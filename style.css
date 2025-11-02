@@ -1,0 +1,290 @@
+/* style.css */
+
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  }
+
+/* Buttons */
+.btn {
+background-color: #4f46e5;
+color: white;
+padding: 12px 25px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: 500;
+transition: all 0.3s;
+
+}
+
+.btn:hover {
+background-color: #3730a3;
+transform: scale(1.1);
+box-shadow: 0 0 15px #4f46e5, 0 0 30px #06b6d4;
+}
+
+/* Navbar */
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 50px;
+background-color: #1f2937;
+color: white;
+transition: all 0.3s;
+}
+
+.nav-links {
+list-style: none;
+display: flex;
+gap: 25px;
+}
+
+.nav-links a {
+color: white;
+text-decoration: none;
+font-weight: 500;
+transition: color 0.3s;
+}
+
+.nav-links a:hover {
+color: #4f46e5;
+}
+
+.logo {
+font-size: 1.8rem;
+font-weight: bold;
+}
+
+/* Sticky Navbar */
+.sticky {
+position: fixed;
+top: 0;
+width: 100%;
+z-index: 100;
+background-color: #1f2937;
+box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Hero Section */
+.hero {
+height: 70vh;
+background: linear-gradient(135deg, #4f46e5, #3b82f6, #06b6d4, #4f46e5);
+background-size: 400% 400%;
+animation: gradientBG 15s ease infinite;
+color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 0 20px;
+}
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* space between heading, text, and button */
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 600px; /* keep text centered and readable */
+}
+
+.hero-content .hero-btn {
+    margin-top: 10px; /* extra spacing from text */
+}
+
+
+@keyframes gradientBG {
+0% { background-position: 0% 50%; }
+50% { background-position: 100% 50%; }
+100% { background-position: 0% 50%; }
+}
+
+/* Hero Animations */
+@keyframes fadeInUp {
+0% { opacity: 0; transform: translateY(50px); }
+100% { opacity: 1; transform: translateY(0); }
+}
+
+.hero-content h1,
+.hero-content p,
+.hero-content .hero-btn {
+animation: fadeInUp 1s ease forwards;
+}
+
+.hero-content h1 { animation-delay: 0.2s; }
+.hero-content p { animation-delay: 0.4s; }
+.hero-content .hero-btn { animation-delay: 0.6s; }
+
+/* Features Section */
+.features {
+padding: 80px 50px;
+background-color: #f3f4f6;
+text-align: center;
+}
+
+.features h2 {
+font-size: 2.2rem;
+margin-bottom: 50px;
+}
+
+.feature-cards {
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.feature-cards .card {
+background: white;
+padding: 30px;
+border-radius: 12px;
+width: 260px;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-cards .card:hover {
+transform: translateY(-10px) scale(1.05);
+box-shadow: 0 15px 30px rgba(79,70,229,0.3);
+}
+
+/* Pricing Section */
+.pricing {
+padding: 80px 50px;
+text-align: center;
+}
+
+.pricing h2 {
+font-size: 2.2rem;
+margin-bottom: 50px;
+}
+
+.pricing-cards {
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.pricing-cards .card {
+background: #f3f4f6;
+padding: 30px;
+border-radius: 12px;
+width: 260px;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pricing-cards .card:hover {
+transform: translateY(-10px);
+box-shadow: 0 15px 30px rgba(79,70,229,0.3);
+}
+
+.pricing-cards .card.highlight {
+border: 2px solid #4f46e5;
+transform: scale(1.05);
+}
+
+
+.pricing-cards .card {
+    display: flex;
+    flex-direction: column; /* stack content vertically */
+    justify-content: space-between;
+    background: #f3f4f6;
+    padding: 30px;
+    border-radius: 12px;
+    width: 260px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    gap: 15px; /* space between elements inside card */
+}
+
+.pricing-cards .card h3 {
+    margin-bottom: 10px;
+}
+
+.pricing-cards .card p {
+    margin-bottom: 15px;
+}
+
+.pricing-cards .card a.btn {
+    align-self: flex-start; /* keeps button below text, aligned nicely */
+}
+
+
+/* Contact Section */
+.contact {
+padding: 80px 50px;
+background-color: #1f2937;
+color: white;
+text-align: center;
+}
+
+.contact h2 {
+font-size: 2rem;
+margin-bottom: 40px;
+}
+
+.contact form {
+display: flex;
+flex-direction: column;
+gap: 20px;
+max-width: 500px;
+margin: 0 auto;
+}
+
+.contact input, .contact textarea {
+padding: 12px;
+border-radius: 8px;
+border: none;
+font-size: 1rem;
+}
+
+.contact textarea {
+min-height: 120px;
+resize: vertical;
+}
+
+/* Footer */
+footer {
+padding: 30px;
+text-align: center;
+background-color: #111827;
+color: white;
+}
+
+/* Scroll Animation */
+section {
+opacity: 1; /* visible by default */
+transform: translateY(0);
+transition: all 0.8s ease;
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+.feature-cards, .pricing-cards {
+flex-direction: column;
+align-items: center;
+}
+
+
+.navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 20px;
+}
+
+
+}
